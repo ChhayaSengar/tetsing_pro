@@ -1,0 +1,3 @@
+com\example\tests\api\UserApiTest.class
+com\example\tests\ui\LoginUITest.class
+com\example\tests\db\UserDBTest.class
